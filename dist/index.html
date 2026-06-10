@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusAero - Frutiger Aero Distraction-Free Learning</title>
+  <!-- SEO Tags -->
+  <meta name="description" content="A premium, distraction-free YouTube learning platform inspired by Windows 7 and the nostalgic Frutiger Aero design language.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22%230072bc%22/><path d=%22M40 30l30 20-30 20z%22 fill=%22white%22/></svg>">
+  <script type="module" crossorigin src="/assets/index-COmPvxn0.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C1U0laMV.css">
+</head>
+<body>
+
+  <!-- Full Windows 7 Style Desktop -->
+  <div class="desktop">
+    
+    <!-- Bubble Decorations for Frutiger Aero feel -->
+    <div class="bubble-decor" style="width: 120px; height: 120px; top: 10%; right: 15%; animation-delay: 0s;"></div>
+    <div class="bubble-decor" style="width: 80px; height: 80px; top: 40%; left: 30%; animation-delay: 3s;"></div>
+    <div class="bubble-decor" style="width: 60px; height: 60px; bottom: 25%; right: 35%; animation-delay: 1.5s;"></div>
+    <div class="bubble-decor" style="width: 150px; height: 150px; top: 60%; right: 5%; animation-delay: 4.5s;"></div>
+    <div class="bubble-decor" style="width: 50px; height: 50px; top: 15%; left: 18%; animation-delay: 2.2s;"></div>
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <div class="desktop-icon" id="desktop-focusaero-pc">
+        <!-- Glossy Computer SVG Icon -->
+        <svg viewBox="0 0 48 48">
+          <defs>
+            <linearGradient id="screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#4fc3f7"/>
+              <stop offset="100%" stop-color="#0288d1"/>
+            </linearGradient>
+            <linearGradient id="body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#cfd8dc"/>
+              <stop offset="100%" stop-color="#78909c"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="6" width="40" height="26" rx="3" fill="url(#body-grad)" stroke="#ffffff" stroke-width="1.5" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.15))"/>
+          <rect x="7" y="9" width="34" height="20" rx="1" fill="url(#screen-grad)"/>
+          <!-- Screen Highlight Gloss -->
+          <path d="M7 9 L41 9 L41 18 L7 12 Z" fill="rgba(255,255,255,0.4)"/>
+          <path d="M20 32 L28 32 L32 40 L16 40 Z" fill="url(#body-grad)" stroke="#ffffff" stroke-width="1"/>
+          <rect x="12" y="40" width="24" height="3" rx="1.5" fill="#455a64"/>
+        </svg>
+        <span>Computer</span>
+      </div>
+
+      <div class="desktop-icon" id="desktop-focusaero-player">
+        <svg viewBox="0 0 48 48">
+          <defs>
+            <linearGradient id="player-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#cfd8dc"/>
+              <stop offset="100%" stop-color="#78909c"/>
+            </linearGradient>
+            <linearGradient id="player-screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#4fc3f7"/>
+              <stop offset="100%" stop-color="#0288d1"/>
+            </linearGradient>
+          </defs>
+          <!-- Outer Casing (Rounded Triangle Play Button shape) -->
+          <path d="M 11 8 A 3 3 0 0 0 8 11 L 8 37 A 3 3 0 0 0 11 40 L 37.5 26.5 A 3 3 0 0 0 37.5 21.5 Z" fill="url(#player-body-grad)" stroke="#ffffff" stroke-width="1.5" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.15))"/>
+          <!-- Inner Blue Core -->
+          <path d="M 14 13 A 2 2 0 0 0 12 15 L 12 33 A 2 2 0 0 0 14 35 L 32 25.5 A 2 2 0 0 0 32 22.5 Z" fill="url(#player-screen-grad)" stroke="#ffffff" stroke-width="0.8"/>
+          <!-- White Play Button -->
+          <path d="M 18 19 L 26 24 L 18 29 Z" fill="#ffffff" filter="drop-shadow(0 1px 2.5px rgba(0,0,0,0.25))"/>
+          <!-- Specular Highlight Glass Shine -->
+          <path d="M 9 12 C 15 10, 28 15, 36 21 C 28 17, 16 14, 9 12 Z" fill="rgba(255, 255, 255, 0.45)"/>
+        </svg>
+        <span>FocusAero<br>Player</span>
+      </div>
+
+      <div class="desktop-icon" id="desktop-settings">
+        <svg viewBox="0 0 48 48">
+          <defs>
+            <linearGradient id="settings-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#cfd8dc"/>
+              <stop offset="100%" stop-color="#78909c"/>
+            </linearGradient>
+            <linearGradient id="settings-blue-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#4fc3f7"/>
+              <stop offset="100%" stop-color="#0288d1"/>
+            </linearGradient>
+          </defs>
+          <path d="M40 22h-3.14a12.04 12.04 0 0 0-1.68-4.07l2.22-2.22a1 1 0 0 0 0-1.42l-2.83-2.83a1 1 0 0 0-1.42 0l-2.22 2.22A12.04 12.04 0 0 0 26 11.14V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v3.14a12.04 12.04 0 0 0-4.07 1.68l-2.22-2.22a1 1 0 0 0-1.42 0L9.46 12.4a1 1 0 0 0 0 1.42l2.22 2.22A12.04 12.04 0 0 0 11.14 22H8a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h3.14a12.04 12.04 0 0 0 1.68 4.07l-2.22 2.22a1 1 0 0 0 0 1.42l2.83 2.83a1 1 0 0 0 1.42 0l2.22-2.22a12.04 12.04 0 0 0 4.07 1.68V40a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-3.14a12.04 12.04 0 0 0 4.07-1.68l2.22 2.22a1 1 0 0 0 1.42 0l2.83-2.83a1 1 0 0 0 0-1.42l-2.22-2.22A12.04 12.04 0 0 0 36.86 26H40a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1z" 
+                fill="url(#settings-body-grad)" stroke="#ffffff" stroke-width="1.5" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.15))"/>
+          <circle cx="24" cy="24" r="9" fill="url(#settings-blue-grad)" stroke="#ffffff" stroke-width="1.2"/>
+          <circle cx="24" cy="24" r="3" fill="#ffffff" opacity="0.9"/>
+          <path d="M12 18 C17 13, 31 13, 36 18 C30 14, 18 14, 12 18 Z" fill="rgba(255,255,255,0.45)"/>
+        </svg>
+        <span>Settings</span>
+      </div>
+
+      <div class="desktop-icon" id="desktop-pomodoro">
+        <svg viewBox="0 0 48 48">
+          <defs>
+            <linearGradient id="pomo-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#cfd8dc"/>
+              <stop offset="100%" stop-color="#78909c"/>
+            </linearGradient>
+            <linearGradient id="pomo-red-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ff8a80"/>
+              <stop offset="50%" stop-color="#ff5252"/>
+              <stop offset="100%" stop-color="#b71c1c"/>
+            </linearGradient>
+          </defs>
+          <!-- Top Ring / Pocket Watch Loop -->
+          <circle cx="24" cy="9" r="6" fill="none" stroke="url(#pomo-body-grad)" stroke-width="2.5" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+          <!-- Plunger Button -->
+          <rect x="21" y="10" width="6" height="5" rx="1" fill="url(#pomo-body-grad)" stroke="#ffffff" stroke-width="1"/>
+          
+          <!-- Outer Casing -->
+          <circle cx="24" cy="28" r="16" fill="url(#pomo-body-grad)" stroke="#ffffff" stroke-width="1.5" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.2))"/>
+          
+          <!-- Red Timer Face -->
+          <circle cx="24" cy="28" r="12" fill="url(#pomo-red-grad)" stroke="#ffffff" stroke-width="1"/>
+          
+          <!-- Clock Hands / Dial indicator -->
+          <circle cx="24" cy="28" r="1.5" fill="#ffffff"/>
+          <line x1="24" y1="28" x2="24" y2="19" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="24" y1="28" x2="29" y2="28" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+          
+          <!-- Tick Marks -->
+          <line x1="24" y1="17" x2="24" y2="18.5" stroke="#ffffff" stroke-width="0.8"/>
+          <line x1="24" y1="39" x2="24" y2="37.5" stroke="#ffffff" stroke-width="0.8"/>
+          <line x1="13" y1="28" x2="14.5" y2="28" stroke="#ffffff" stroke-width="0.8"/>
+          <line x1="35" y1="28" x2="33.5" y2="28" stroke="#ffffff" stroke-width="0.8"/>
+          
+          <!-- Specular Highlight Glass Gloss -->
+          <path d="M13.5 23 C17 17, 31 17, 34.5 23 C30 20, 18 20, 13.5 23 Z" fill="rgba(255, 255, 255, 0.45)"/>
+        </svg>
+        <span>Pomodoro</span>
+      </div>
+    </div>
+
+    <!-- --- Main Aero Glass Window --- -->
+    <div class="aero-window" id="aero-window">
+      
+      <!-- Title Bar -->
+      <div class="window-titlebar" id="window-titlebar">
+        <div class="window-title">
+          <svg viewBox="0 0 24 24" style="width:18px; height:18px;">
+            <defs>
+              <linearGradient id="tb-player-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+              <linearGradient id="tb-player-screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#4fc3f7"/>
+                <stop offset="100%" stop-color="#0288d1"/>
+              </linearGradient>
+            </defs>
+            <!-- Outer Casing -->
+            <path d="M 6 4 A 1.5 1.5 0 0 0 4.5 5.5 L 4.5 18.5 A 1.5 1.5 0 0 0 6 20 L 19.5 13.5 A 1.5 1.5 0 0 0 19.5 10.5 Z" fill="url(#tb-player-body-grad)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <!-- Blue Core -->
+            <path d="M 8 7 A 1 1 0 0 0 7 8 L 7 16 A 1 1 0 0 0 8 17 L 16.5 13 A 1 1 0 0 0 16.5 11 Z" fill="url(#tb-player-screen-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- White Play Button -->
+            <path d="M 10 10 L 14 12 L 10 14 Z" fill="#ffffff"/>
+            <!-- Gloss Shine -->
+            <path d="M 5 6.5 C 8 5.5, 14 8, 18 11 C 14 9, 8 8, 5 6.5 Z" fill="rgba(255,255,255,0.4)"/>
+          </svg>
+          <span>FocusAero - Learning Environment</span>
+        </div>
+        <div class="window-controls">
+          <div class="control-btn minimize" id="btn-minimize" title="Minimize">
+            <svg viewBox="0 0 10 10"><path d="M0 8h10v2H0z"/></svg>
+          </div>
+          <div class="control-btn maximize" id="btn-maximize" title="Maximize">
+            <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1V1zm1 2h6v5H2V3z"/></svg>
+          </div>
+          <div class="control-btn close" id="btn-close" title="Close">
+            <svg viewBox="0 0 10 10"><path d="M1 0L0 1l4 4-4 4 1 1 4-4 4 4 1-1-4-4 4-4-1-1-4 4z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Window Workspace Area -->
+      <div class="window-client" id="window-client">
+        
+        <!-- Windows Explorer Navigation Toolbar -->
+        <div class="window-toolbar">
+          <div class="nav-buttons">
+            <div class="nav-btn disabled" id="nav-back" title="Go back to Welcome Screen">
+              <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </div>
+            <div class="nav-btn disabled" id="nav-forward">
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </div>
+          </div>
+
+          <!-- Address Bar -->
+          <div class="address-bar">
+            <svg viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+            <div class="address-text" id="address-text">Computer &gt; FocusAero &gt; Welcome</div>
+            <div class="address-refresh" title="Reload Playlist" onclick="location.reload()">
+              <svg viewBox="0 0 24 24" width="12" height="12"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+            </div>
+          </div>
+
+          <!-- Search Box -->
+          <div class="search-box-wrapper">
+            <input type="text" id="search-box" placeholder="Search lectures...">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </div>
+        </div>
+
+        <!-- 1. LANDING / IMPORT SCREEN -->
+        <div class="landing-screen" id="landing-screen">
+          <div class="logo-container">
+            <svg viewBox="0 0 48 48" style="width: 100px; height: 100px; filter: drop-shadow(0 4px 10px rgba(0, 114, 188, 0.3)); margin-bottom: 15px;">
+              <defs>
+                <linearGradient id="logo-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#cfd8dc"/>
+                  <stop offset="100%" stop-color="#78909c"/>
+                </linearGradient>
+                <linearGradient id="logo-screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#4fc3f7"/>
+                  <stop offset="100%" stop-color="#0288d1"/>
+                </linearGradient>
+              </defs>
+              <!-- Outer Casing (Rounded Triangle Play Button shape) -->
+              <path d="M 11 8 A 3 3 0 0 0 8 11 L 8 37 A 3 3 0 0 0 11 40 L 37.5 26.5 A 3 3 0 0 0 37.5 21.5 Z" fill="url(#logo-body-grad)" stroke="#ffffff" stroke-width="1.5" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.15))"/>
+              <!-- Inner Blue Core -->
+              <path d="M 14 13 A 2 2 0 0 0 12 15 L 12 33 A 2 2 0 0 0 14 35 L 32 25.5 A 2 2 0 0 0 32 22.5 Z" fill="url(#logo-screen-grad)" stroke="#ffffff" stroke-width="0.8"/>
+              <!-- White Play Button -->
+              <path d="M 18 19 L 26 24 L 18 29 Z" fill="#ffffff" filter="drop-shadow(0 1px 2.5px rgba(0,0,0,0.25))"/>
+              <!-- Specular Highlight Glass Shine -->
+              <path d="M 9 12 C 15 10, 28 15, 36 21 C 28 17, 16 14, 9 12 Z" fill="rgba(255, 255, 255, 0.45)"/>
+            </svg>
+            <h1 class="logo-title">FocusAero</h1>
+            <div class="logo-subtitle">DISTRACTION-FREE LEARNING CENTER</div>
+          </div>
+
+          <!-- Windows 7 Glass Card Panel -->
+          <div class="import-card fade-in">
+            <h2 class="input-label">Import YouTube Playlist or Course Links:</h2>
+            <div class="url-input-wrapper">
+              <input type="text" id="playlist-url" class="url-input" placeholder="Paste YouTube Playlist URL (e.g. https://www.youtube.com/playlist?list=...)">
+              <button class="btn-glossy green" id="import-btn">
+                <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/></svg>
+                Import Playlist
+              </button>
+            </div>
+            <p style="font-size: 10.5px; color: #587594; margin-top: -5px; line-height: 1.4;">
+              * You can paste a YouTube Playlist URL, a single Video URL, or even a comma-separated list of individual video links.
+            </p>
+          </div>
+
+          <div class="courses-headline" id="imported-playlists-headline">Your Learning Journeys:</div>
+          <div class="curated-list" id="imported-playlists-list">
+            <!-- User imported playlists dynamically injected -->
+          </div>
+        </div>
+
+        <!-- 2. MAIN LEARNING WORKSPACE -->
+        <div class="focus-workspace hidden" id="focus-workspace">
+          
+          <!-- Explorer-Style Navigation Sidebar -->
+          <div class="explorer-sidebar">
+            <div class="sidebar-title">Lectures Navigation</div>
+            
+            <!-- Folder tree list -->
+            <div class="tree-view" id="tree-root">
+              <!-- Folder items dynamically injected -->
+            </div>
+
+            <!-- Windows 7 style Course Completion progress -->
+            <div style="padding: 15px; background: rgba(255, 255, 255, 0.4); border-top: 1px solid #d0dfed;">
+              <div style="display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; color: #23476d; margin-bottom: 6px;">
+                <span>Course Progress</span>
+                <span id="course-progress-fraction">0 of 0 completed</span>
+              </div>
+              <div class="progress-bar-track" style="height: 16px; border-radius: 4px;">
+                <div class="progress-bar-fill" id="course-progress-bar-fill" style="width: 0%; border-radius: 3px;"></div>
+              </div>
+              <div style="font-size: 13px; font-weight: 700; color: #5cbd32; text-align: right; margin-top: 5px;" id="course-progress-percent">0%</div>
+            </div>
+          </div>
+
+          <!-- Right Video Player Area -->
+          <div class="player-container">
+            
+            <!-- Focus Mode active indicator -->
+            <div class="focus-badge" id="focus-badge" style="cursor: pointer;">
+              <div class="btn-glossy" style="height: 28px; padding: 0 12px; font-size: 11px; background: rgba(255,255,255,0.7);">
+                <svg viewBox="0 0 24 24" style="width: 14px; height: 14px;"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                <span>Distraction-Free</span>
+              </div>
+            </div>
+
+            <!-- Video Player screen -->
+            <div class="video-player-wrapper" id="video-player">
+              <div id="player-frame"></div>
+            </div>
+
+            <!-- Windows Media Player controls -->
+            <div class="media-controller">
+              
+              <!-- Previous, Play/Pause, Next controls -->
+              <div class="playback-controls">
+                <button class="control-circle-btn" id="btn-prev" title="Previous Video">
+                  <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+                </button>
+                <button class="control-circle-btn play-pause" id="btn-play-pause" title="Play (Space)">
+                  <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+                <button class="control-circle-btn" id="btn-next" title="Next Video">
+                  <svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6z"/></svg>
+                </button>
+              </div>
+
+              <!-- Seek Timeline progress slider -->
+              <div class="progress-area">
+                <div class="progress-bar-track" id="progress-bar-track" title="Click to seek">
+                  <div class="progress-bar-fill" id="progress-bar-fill"></div>
+                </div>
+                <div class="progress-info">
+                  <span id="play-time-text">0:00 / 0:00</span>
+                  <span style="color: #6bb2e2;">Focus Player v1.0</span>
+                </div>
+              </div>
+
+              <!-- Volume controls -->
+              <div class="volume-control">
+                <div id="volume-icon" title="Mute/Unmute">
+                  <svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+                </div>
+                <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="80" title="Adjust Volume">
+              </div>
+
+              <!-- Speed Controls -->
+              <div class="speed-control" style="display: flex; align-items: center; gap: 4px;">
+                <span style="font-size: 10px; font-weight: bold; color: #23476d;">Speed:</span>
+                <select id="speed-select" class="btn-glossy" style="height: 26px; padding: 0 4px; font-size: 11px; width: 62px; cursor: pointer; border-radius: 4px; border: 1px solid #7c9ebf;">
+                  <option value="0.25">0.25x</option>
+                  <option value="0.5">0.5x</option>
+                  <option value="0.75">0.75x</option>
+                  <option value="1" selected>1.0x</option>
+                  <option value="1.25">1.25x</option>
+                  <option value="1.5">1.5x</option>
+                  <option value="1.75">1.75x</option>
+                  <option value="2">2.0x</option>
+                </select>
+              </div>
+
+              <!-- Toggle Sidebar/Focus Mode button -->
+              <button class="control-circle-btn" id="btn-toggle-focus" title="Distraction-Free Focus Mode">
+                <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 16H5V5h12v14z"/></svg>
+              </button>
+
+              <!-- Fullscreen button -->
+              <button class="control-circle-btn" id="btn-fullscreen" title="Fullscreen Video Player">
+                <svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Windows 7 Aero Taskbar -->
+    <div class="taskbar">
+      <!-- Start Button (Windows Orb) -->
+      <div class="start-button" title="Start FocusAero" onclick="alert('FocusAero OS v1.0 - Frutiger Aero Edition')">
+        <svg viewBox="0 0 24 24">
+          <!-- Colorful start flag grid inside orb -->
+          <circle cx="12" cy="12" r="10" fill="none" />
+          <path d="M6 7c2.5 0 3.5-1.5 6-1.5s3.5 1.5 6 1.5v6.5c-2.5 0-3.5-1.5-6-1.5s-3.5 1.5-6 1.5V7z" fill="#f44336"/>
+          <path d="M6 13.5c2.5 0 3.5-1.5 6-1.5s3.5 1.5 6 1.5V20c-2.5 0-3.5-1.5-6-1.5s-3.5 1.5-6 1.5v-6.5z" fill="#00bcd4"/>
+          <path d="M6 7.5h12v1.5H6z" fill="#ffeb3b" opacity="0.3"/>
+          <path d="M6 14h12v1.5H6z" fill="#4caf50" opacity="0.3"/>
+        </svg>
+      </div>
+
+      <!-- Active app tiles -->
+      <div class="taskbar-items">
+        <div class="taskbar-app active" id="taskbar-app-focusaero" title="FocusAero Learning Center">
+          <svg viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="tb-player-taskbar-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+              <linearGradient id="tb-player-taskbar-screen-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#4fc3f7"/>
+                <stop offset="100%" stop-color="#0288d1"/>
+              </linearGradient>
+            </defs>
+            <!-- Outer Casing -->
+            <path d="M 6 4 A 1.5 1.5 0 0 0 4.5 5.5 L 4.5 18.5 A 1.5 1.5 0 0 0 6 20 L 19.5 13.5 A 1.5 1.5 0 0 0 19.5 10.5 Z" fill="url(#tb-player-taskbar-body-grad)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <!-- Blue Core -->
+            <path d="M 8 7 A 1 1 0 0 0 7 8 L 7 16 A 1 1 0 0 0 8 17 L 16.5 13 A 1 1 0 0 0 16.5 11 Z" fill="url(#tb-player-taskbar-screen-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- White Play Button -->
+            <path d="M 10 10 L 14 12 L 10 14 Z" fill="#ffffff"/>
+            <!-- Gloss Shine -->
+            <path d="M 5 6.5 C 8 5.5, 14 8, 18 11 C 14 9, 8 8, 5 6.5 Z" fill="rgba(255,255,255,0.4)"/>
+          </svg>
+        </div>
+        <div class="taskbar-app" id="taskbar-app-computer" title="Computer" style="display: none;">
+          <svg viewBox="0 0 24 24" style="width:24px; height:24px;"><rect x="4" y="6" width="16" height="10" rx="1" fill="#78909c"/><rect x="6" y="8" width="12" height="6" fill="#0288d1"/><path d="M9 18h6v2H9z" fill="#78909c"/></svg>
+        </div>
+        <div class="taskbar-app" id="taskbar-app-notepad" title="Notepad" style="display: none;">
+          <svg viewBox="0 0 24 24" style="width:24px; height:24px;"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" fill="#ffb300"/></svg>
+        </div>
+        <div class="taskbar-app" id="taskbar-app-settings" title="Settings" style="display: none;">
+          <svg viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="tb-settings-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+            </defs>
+            <path d="M20 11h-1.5a6 6 0 0 0-.8-2l1.1-1.1a0.5 0 0 0 0-.7l-1.4-1.4a0.5 0 0 0-.7 0l-1.1 1.1a6 6 0 0 0-2-.8V6a0.5 0 0 0-.5-.5h-2a0.5 0 0 0-.5.5v1.5c-.7.2-1.4.5-2 .8L7.5 6.2a0.5 0 0 0-.7 0L5.4 7.6a0.5 0 0 0 0 .7l1.1 1.1c-.3.6-.6 1.3-.8 2H4.2a0.5 0 0 0-.5.5v2c0 .3.2.5.5.5h1.5c.2.7.5 1.4.8 2l-1.1 1.1a0.5 0 0 0 0 .7l1.4 1.4c.2.2.5.2.7 0l1.1-1.1c.6.3 1.3.6 2 .8V20c0 .3.2.5.5.5h2c0.3 0 .5-.2.5-.5v-1.5c.7-.2 1.4-.5 2-.8l1.1 1.1c.2.2.5.2.7 0l1.4-1.4a0.5 0 0 0 0-.7l-1.1-1.1c.3-.6.6-1.3.8-2H20a0.5 0 0 0 .5-.5v-2a0.5 0 0 0-.5-.5z" 
+                  fill="url(#tb-settings-body-grad)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <circle cx="12" cy="12" r="4" fill="#0288d1" stroke="#ffffff" stroke-width="0.8"/>
+            <circle cx="12" cy="12" r="1.2" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="taskbar-app" id="taskbar-app-pomodoro" title="Pomodoro Timer" style="display: none;">
+          <svg viewBox="0 0 24 24">
+            <defs>
+              <linearGradient id="tb-pomo-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+              <linearGradient id="tb-pomo-red-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ff8a80"/>
+                <stop offset="100%" stop-color="#c0392b"/>
+              </linearGradient>
+            </defs>
+            <!-- Top Loop -->
+            <circle cx="12" cy="4.5" r="3" fill="none" stroke="url(#tb-pomo-body-grad)" stroke-width="1.2"/>
+            <!-- Plunger Button -->
+            <rect x="10.5" y="5" width="3" height="2.5" rx="0.5" fill="url(#tb-pomo-body-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- Outer Casing -->
+            <circle cx="12" cy="14" r="8" fill="url(#tb-pomo-body-grad)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <!-- Red Face -->
+            <circle cx="12" cy="14" r="5.8" fill="url(#tb-pomo-red-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- Center and Hand -->
+            <circle cx="12" cy="14" r="0.8" fill="#ffffff"/>
+            <line x1="12" y1="14" x2="12" y2="10" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round"/>
+            <!-- Gloss -->
+            <path d="M6.8 11.5 C8.5 8.5, 15.5 8.5, 17.2 11.5 C15 10, 9 10, 6.8 11.5 Z" fill="rgba(255,255,255,0.4)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- System Tray (Clock, Status, Show Desktop) -->
+      <div class="system-tray">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="white" style="opacity: 0.85;" title="Network Connected"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.53c-.26-.81-1-1.4-1.9-1.4h-1v-3c0-.55-.45-1-1-1h-6v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+        <div id="tray-volume-btn" style="display: flex; align-items: center; cursor: pointer;" title="Volume">
+          <svg id="tray-volume-icon" viewBox="0 0 24 24" width="16" height="16" fill="white" style="opacity: 0.85;"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+        </div>
+        <div id="system-time" style="font-size: 11px;">12:00 PM</div>
+        <div class="show-desktop-bar" title="Show Desktop" onclick="alert('Showing Desktop: FocusAero Window minimized!')"></div>
+      </div>
+    </div>
+
+    <!-- --- Computer Window --- -->
+    <div class="aero-window minimized" id="computer-window" style="left: 10%; top: 12%; width: 750px; height: 500px; z-index: 9;">
+      <!-- Title Bar -->
+      <div class="window-titlebar" id="computer-titlebar">
+        <div class="window-title">
+          <svg viewBox="0 0 24 24" style="width:18px; height:18px;"><rect x="4" y="6" width="16" height="10" rx="1" fill="#78909c"/><rect x="6" y="8" width="12" height="6" fill="#0288d1"/><path d="M9 18h6v2H9z" fill="#78909c"/></svg>
+          <span>Computer</span>
+        </div>
+        <div class="window-controls">
+          <div class="control-btn minimize" id="computer-minimize" title="Minimize">
+            <svg viewBox="0 0 10 10"><path d="M0 8h10v2H0z"/></svg>
+          </div>
+          <div class="control-btn maximize" id="computer-maximize" title="Maximize">
+            <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1V1zm1 2h6v5H2V3z"/></svg>
+          </div>
+          <div class="control-btn close" id="computer-close" title="Close">
+            <svg viewBox="0 0 10 10"><path d="M1 0L0 1l4 4-4 4 1 1 4-4 4 4 1-1-4-4 4-4-1-1-4 4z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Window Workspace Area -->
+      <div class="window-client">
+        <!-- Explorer Toolbar -->
+        <div class="window-toolbar">
+          <div class="nav-buttons">
+            <div class="nav-btn disabled" id="computer-nav-back" title="Go Back">
+              <svg viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </div>
+          </div>
+
+          <!-- Address Bar -->
+          <div class="address-bar">
+            <svg viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+            <div class="address-text" id="computer-address-text">Computer</div>
+          </div>
+
+          <!-- Action Buttons -->
+          <button class="btn-glossy" id="btn-computer-new-drive" style="height:24px; padding:0 8px; font-size:11px;">
+            <svg viewBox="0 0 24 24" style="width:12px; height:12px; fill:#1c4b72;"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+            Add New Drive
+          </button>
+          <button class="btn-glossy hidden" id="btn-computer-new-file" style="height:24px; padding:0 8px; font-size:11px;">
+            <svg viewBox="0 0 24 24" style="width:12px; height:12px; fill:#1c4b72;"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+            New Document
+          </button>
+        </div>
+
+        <!-- Computer Client View Area -->
+        <div id="computer-explorer-content" style="flex: 1; padding: 15px; overflow-y: auto; background: #ffffff; min-height: 0;">
+          <!-- Drives grid / folders list dynamically rendered here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- --- Notepad Window --- -->
+    <div class="aero-window minimized" id="notepad-window" style="left: 20%; top: 20%; width: 500px; height: 400px; z-index: 15;">
+      <!-- Title Bar -->
+      <div class="window-titlebar" id="notepad-titlebar">
+        <div class="window-title">
+          <svg viewBox="0 0 24 24" style="width:18px; height:18px;"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z" fill="#fbc02d"/></svg>
+          <span id="notepad-window-title">Notepad - Untitled.txt</span>
+        </div>
+        <div class="window-controls">
+          <div class="control-btn minimize" id="notepad-minimize" title="Minimize">
+            <svg viewBox="0 0 10 10"><path d="M0 8h10v2H0z"/></svg>
+          </div>
+          <div class="control-btn maximize" id="notepad-maximize" title="Maximize">
+            <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1V1zm1 2h6v5H2V3z"/></svg>
+          </div>
+          <div class="control-btn close" id="notepad-close" title="Close">
+            <svg viewBox="0 0 10 10"><path d="M1 0L0 1l4 4-4 4 1 1 4-4 4 4 1-1-4-4 4-4-1-1-4 4z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Window Workspace Area -->
+      <div class="window-client" style="background: #ffffff; padding: 0; display: flex; flex-direction: column;">
+        <textarea id="notepad-text-content" style="width: 100%; flex: 1; border: none; outline: none; padding: 10px; font-family: Consolas, Monaco, monospace; font-size: 13px; resize: none; color:#333; background:#fff;"></textarea>
+        <!-- Notepad footer actions -->
+        <div style="height: 38px; border-top: 1px solid #dcdcdc; display: flex; align-items: center; justify-content: flex-end; padding: 0 10px; gap: 8px; background: #f0f0f0;">
+          <span id="notepad-status-msg" style="font-size: 11px; color: #666; margin-right: auto; padding-left: 5px;"></span>
+          <button class="btn-glossy" id="btn-notepad-cancel" style="height: 24px; padding: 0 12px; font-size: 11px;">Cancel</button>
+          <button class="btn-glossy green" id="btn-notepad-save" style="height: 24px; padding: 0 12px; font-size: 11px;">Save Note</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- --- Settings Window --- -->
+    <div class="aero-window minimized" id="settings-window" style="left: 15%; top: 18%; width: 700px; height: 480px; z-index: 12;">
+      <!-- Title Bar -->
+      <div class="window-titlebar" id="settings-titlebar">
+        <div class="window-title">
+          <svg viewBox="0 0 24 24" style="width:18px; height:18px;">
+            <defs>
+              <linearGradient id="tb-settings-body-grad-2" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+            </defs>
+            <path d="M20 11h-1.5a6 6 0 0 0-.8-2l1.1-1.1a0.5 0 0 0 0-.7l-1.4-1.4a0.5 0 0 0-.7 0l-1.1 1.1a6 6 0 0 0-2-.8V6a0.5 0 0 0-.5-.5h-2a0.5 0 0 0-.5.5v1.5c-.7.2-1.4.5-2 .8L7.5 6.2a0.5 0 0 0-.7 0L5.4 7.6a0.5 0 0 0 0 .7l1.1 1.1c-.3.6-.6 1.3-.8 2H4.2a0.5 0 0 0-.5.5v2c0 .3.2.5.5.5h1.5c.2.7.5 1.4.8 2l-1.1 1.1a0.5 0 0 0 0 .7l1.4 1.4c.2.2.5.2.7 0l1.1-1.1c.6.3 1.3.6 2 .8V20c0 .3.2.5.5.5h2c0.3 0 .5-.2.5-.5v-1.5c.7-.2 1.4-.5 2-.8l1.1 1.1c.2.2.5.2.7 0l1.4-1.4a0.5 0 0 0 0-.7l-1.1-1.1c.3-.6.6-1.3.8-2H20a0.5 0 0 0 .5-.5v-2a0.5 0 0 0-.5-.5z" 
+                  fill="url(#tb-settings-body-grad-2)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <circle cx="12" cy="12" r="4" fill="#0288d1" stroke="#ffffff" stroke-width="0.8"/>
+            <circle cx="12" cy="12" r="1.2" fill="#ffffff"/>
+          </svg>
+          <span>Settings</span>
+        </div>
+        <div class="window-controls">
+          <div class="control-btn minimize" id="settings-minimize" title="Minimize">
+            <svg viewBox="0 0 10 10"><path d="M0 8h10v2H0z"/></svg>
+          </div>
+          <div class="control-btn maximize" id="settings-maximize" title="Maximize">
+            <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1V1zm1 2h6v5H2V3z"/></svg>
+          </div>
+          <div class="control-btn close" id="settings-close" title="Close">
+            <svg viewBox="0 0 10 10"><path d="M1 0L0 1l4 4-4 4 1 1 4-4 4 4 1-1-4-4 4-4-1-1-4 4z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Window Workspace Area -->
+      <div class="window-client" style="background: #ffffff; flex: 1; display: flex; flex-direction: row; overflow: hidden; border-bottom-left-radius: 7px; border-bottom-right-radius: 7px;">
+        
+        <!-- Settings Left Sidebar -->
+        <div style="width: 180px; background: #f5f6f7; border-right: 1px solid #dcdcdc; display: flex; flex-direction: column; padding: 15px 0; gap: 4px;">
+          <div class="settings-nav-item active" style="padding: 8px 16px; font-size: 12px; font-weight: 600; color: #1c4b72; background: #e0ecf8; cursor: pointer; border-left: 3px solid #3a8ab4;">
+            Personalization
+          </div>
+          <div class="settings-nav-item" style="padding: 8px 16px; font-size: 12px; font-weight: 600; color: #666; cursor: not-allowed; opacity: 0.6;" title="System features locked">
+            System
+          </div>
+          <div class="settings-nav-item" style="padding: 8px 16px; font-size: 12px; font-weight: 600; color: #666; cursor: not-allowed; opacity: 0.6;" title="Network features locked">
+            Network & Internet
+          </div>
+          <div class="settings-nav-item" style="padding: 8px 16px; font-size: 12px; font-weight: 600; color: #666; cursor: not-allowed; opacity: 0.6;" title="Accounts features locked">
+            User Accounts
+          </div>
+        </div>
+
+        <!-- Settings Content View -->
+        <div style="flex: 1; display: flex; flex-direction: column; padding: 20px; overflow-y: auto; background: #ffffff;">
+          
+          <h2 style="font-size: 16px; font-weight: 600; color: #1c4b72; margin-bottom: 5px; text-align: left;">Desktop Background Personalization</h2>
+          <p style="font-size: 11px; color: #666; margin-bottom: 20px; text-align: left;">Choose a wallpaper preset or upload your own custom image to change the desktop background.</p>
+
+          <!-- Wallpaper Presets Grid -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 15px; margin-bottom: 25px;">
+            
+            <div class="wallpaper-preset-card active-preset" data-preset="stock" style="border: 2px solid #3a8ab4; border-radius: 4px; padding: 3px; cursor: pointer; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: all 0.15s ease;">
+              <div class="settings-stock-thumbnail" style="height: 70px; background-size: cover; background-position: center; border-radius: 2px;"></div>
+              <div style="font-size: 11px; font-weight: 600; text-align: center; padding-top: 5px; color: #333;">FocusAero Default</div>
+            </div>
+
+            <!-- Preset 2: Aurora -->
+            <div class="wallpaper-preset-card" data-preset="aurora" style="border: 2px solid #dcdcdc; border-radius: 4px; padding: 3px; cursor: pointer; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: all 0.15s ease;">
+              <div style="height: 70px; background: linear-gradient(135deg, #00c6ff 0%, #0072bc 100%); border-radius: 2px;"></div>
+              <div style="font-size: 11px; font-weight: 600; text-align: center; padding-top: 5px; color: #333;">Classic Aurora</div>
+            </div>
+
+            <!-- Preset 3: Eco Hill -->
+            <div class="wallpaper-preset-card" data-preset="hill" style="border: 2px solid #dcdcdc; border-radius: 4px; padding: 3px; cursor: pointer; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: all 0.15s ease;">
+              <div style="height: 70px; background: linear-gradient(135deg, #a8ff78 0%, #78ffd6 100%); border-radius: 2px;"></div>
+              <div style="font-size: 11px; font-weight: 600; text-align: center; padding-top: 5px; color: #333;">Eco Valley</div>
+            </div>
+
+            <!-- Preset 4: Soft Sky -->
+            <div class="wallpaper-preset-card" data-preset="sky" style="border: 2px solid #dcdcdc; border-radius: 4px; padding: 3px; cursor: pointer; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: all 0.15s ease;">
+              <div style="height: 70px; background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%); border-radius: 2px;"></div>
+              <div style="font-size: 11px; font-weight: 600; text-align: center; padding-top: 5px; color: #333;">Soft Horizon</div>
+            </div>
+
+            <!-- Preset 5: Dark Glass -->
+            <div class="wallpaper-preset-card" data-preset="glass" style="border: 2px solid #dcdcdc; border-radius: 4px; padding: 3px; cursor: pointer; background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: all 0.15s ease;">
+              <div style="height: 70px; background: linear-gradient(135deg, #1f1f2e 0%, #0d0d13 100%); border-radius: 2px;"></div>
+              <div style="font-size: 11px; font-weight: 600; text-align: center; padding-top: 5px; color: #333;">Dark Glass</div>
+            </div>
+
+            <!-- Custom Upload box -->
+            <div class="wallpaper-preset-card" id="btn-settings-upload" style="border: 2px dashed #a3b8cc; border-radius: 4px; padding: 3px; cursor: pointer; background: #fafafa; box-shadow: 0 2px 5px rgba(0,0,0,0.02); display: flex; flex-direction: column; justify-content: center; align-items: center; height: 95px; transition: all 0.15s ease;">
+              <svg viewBox="0 0 24 24" style="width: 24px; height: 24px; fill: #4c6680; margin-bottom: 5px;"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
+              <div style="font-size: 11px; font-weight: 700; color: #4c6680; text-align: center;">Browse Custom...</div>
+            </div>
+
+          </div>
+
+          <!-- Actions -->
+          <div style="display: flex; gap: 10px; margin-top: auto; justify-content: flex-end; border-top: 1px solid #eaeaea; padding-top: 15px;">
+            <button class="btn-glossy" id="btn-settings-reset" style="height: 28px; padding: 0 16px; font-size: 11px;">Reset to Default</button>
+            <button class="btn-glossy green" id="btn-settings-close" style="height: 28px; padding: 0 16px; font-size: 11px;">OK</button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- --- Pomodoro Timer Window --- -->
+    <div class="aero-window minimized" id="pomodoro-window" style="left: 25%; top: 22%; width: 320px; height: 380px; z-index: 12;">
+      <!-- Title Bar -->
+      <div class="window-titlebar" id="pomodoro-titlebar">
+        <div class="window-title">
+          <svg viewBox="0 0 24 24" style="width:18px; height:18px;">
+            <defs>
+              <linearGradient id="tb-pomo-titlebar-body-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#cfd8dc"/>
+                <stop offset="100%" stop-color="#78909c"/>
+              </linearGradient>
+              <linearGradient id="tb-pomo-titlebar-red-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ff8a80"/>
+                <stop offset="100%" stop-color="#c0392b"/>
+              </linearGradient>
+            </defs>
+            <!-- Top Loop -->
+            <circle cx="12" cy="4.5" r="3" fill="none" stroke="url(#tb-pomo-titlebar-body-grad)" stroke-width="1.2"/>
+            <!-- Plunger Button -->
+            <rect x="10.5" y="5" width="3" height="2.5" rx="0.5" fill="url(#tb-pomo-titlebar-body-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- Outer Casing -->
+            <circle cx="12" cy="14" r="8" fill="url(#tb-pomo-titlebar-body-grad)" stroke="#ffffff" stroke-width="0.8" filter="drop-shadow(0 1px 2px rgba(0,0,0,0.15))"/>
+            <!-- Red Face -->
+            <circle cx="12" cy="14" r="5.8" fill="url(#tb-pomo-titlebar-red-grad)" stroke="#ffffff" stroke-width="0.5"/>
+            <!-- Center and Hand -->
+            <circle cx="12" cy="14" r="0.8" fill="#ffffff"/>
+            <line x1="12" y1="14" x2="12" y2="10" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round"/>
+            <!-- Gloss -->
+            <path d="M6.8 11.5 C8.5 8.5, 15.5 8.5, 17.2 11.5 C15 10, 9 10, 6.8 11.5 Z" fill="rgba(255,255,255,0.4)"/>
+          </svg>
+          <span>Pomodoro Timer</span>
+        </div>
+        <div class="window-controls">
+          <div class="control-btn minimize" id="pomodoro-minimize" title="Minimize">
+            <svg viewBox="0 0 10 10"><path d="M0 8h10v2H0z"/></svg>
+          </div>
+          <div class="control-btn maximize" id="pomodoro-maximize" style="opacity: 0.5; cursor: not-allowed;" title="Maximize (Disabled)">
+            <svg viewBox="0 0 10 10"><path d="M1 1h8v8H1V1zm1 2h6v5H2V3z"/></svg>
+          </div>
+          <div class="control-btn close" id="pomodoro-close" title="Close">
+            <svg viewBox="0 0 10 10"><path d="M1 0L0 1l4 4-4 4 1 1 4-4 4 4 1-1-4-4 4-4-1-1-4 4z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Window Workspace Area -->
+      <div class="window-client" style="background: linear-gradient(135deg, #f5f8fa 0%, #e4eef5 100%); flex: 1; display: flex; flex-direction: column; overflow: hidden; border-bottom-left-radius: 7px; border-bottom-right-radius: 7px; padding: 20px; align-items: center; justify-content: space-between; font-family: var(--font-aero);">
+        
+        <!-- Timer Modes Selector -->
+        <div style="display: flex; gap: 6px; width: 100%;">
+          <button class="btn-glossy active-mode" id="btn-pomo-work" style="flex: 1; height: 28px; padding: 0; font-size: 11px;">Focus</button>
+          <button class="btn-glossy" id="btn-pomo-short" style="flex: 1; height: 28px; padding: 0; font-size: 11px;">Short Break</button>
+          <button class="btn-glossy" id="btn-pomo-long" style="flex: 1; height: 28px; padding: 0; font-size: 11px;">Long Break</button>
+        </div>
+
+        <!-- Timer Display (Windows 7 Aero Glass / Gloss Digital Style) -->
+        <div style="margin: 15px 0; background: linear-gradient(to bottom, rgba(230,240,250,0.8), rgba(200,220,240,0.9)); border: 1px solid #9dc0dc; border-radius: 8px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1), 0 2px 8px rgba(0,0,0,0.05); width: 100%; text-align: center; padding: 20px 0; position: relative; overflow: hidden;">
+          <!-- Shiny light gloss overlay -->
+          <div style="position: absolute; top: 0; left: 0; right: 0; height: 50%; background: linear-gradient(to bottom, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 100%); z-index: 1;"></div>
+          <!-- Digital Timer Text -->
+          <span id="pomo-timer-display" style="font-size: 44px; font-weight: bold; color: #1c4b72; text-shadow: 0 2px 4px rgba(28,75,114,0.15), 0 0 10px rgba(157,220,255,0.4); position: relative; z-index: 2; font-family: monospace;">25:00</span>
+          <!-- Timer label (e.g. Focus Time) -->
+          <div id="pomo-timer-label" style="font-size: 10px; font-weight: bold; color: #4c6c8c; margin-top: 4px; position: relative; z-index: 2; letter-spacing: 0.5px;">FOCUS TIME</div>
+        </div>
+
+        <!-- Timer Controls -->
+        <div style="display: flex; gap: 10px; width: 100%;">
+          <button class="btn-glossy green" id="btn-pomo-start" style="flex: 2; height: 36px; font-size: 13px;">Start</button>
+          <button class="btn-glossy" id="btn-pomo-reset" style="flex: 1; height: 36px; font-size: 13px;">Reset</button>
+        </div>
+
+        <!-- Circular Progress (Aero Sheen style bar at the bottom) -->
+        <div class="progress-bar-track" style="width: 100%; height: 10px; margin-top: 15px;">
+          <div class="progress-bar-fill" id="pomo-progress-fill" style="width: 100%; height: 100%;"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Taskbar Volume Popup -->
+    <div id="tray-volume-popup" class="context-menu hidden" style="position: absolute; bottom: 45px; right: 55px; width: 44px; height: 140px; z-index: 10000; padding: 12px 6px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);">
+      <input type="range" id="tray-volume-slider" min="0" max="100" value="80" style="-webkit-appearance: slider-vertical; width: 8px; height: 90px; cursor: pointer; outline: none;">
+      <div id="tray-volume-mute-btn" style="cursor: pointer; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px;" title="Mute/Unmute">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="#345c85"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+      </div>
+    </div>
+
+    <!-- Hidden Wallpaper Upload input -->
+    <input type="file" id="wallpaper-upload" accept="image/*" class="hidden">
+
+    <!-- Desktop Context Menu (Windows 7 Personalize Context) -->
+    <div id="desktop-context-menu" class="context-menu hidden">
+      <div class="context-menu-item" id="menu-change-wallpaper">
+        <svg viewBox="0 0 24 24"><path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/></svg>
+        Change Wallpaper...
+      </div>
+      <div class="context-menu-item" id="menu-reset-wallpaper">
+        <svg viewBox="0 0 24 24"><path d="M12.5 8c-2.65 0-5.05.99-6.9 2.6L2 7v9h9l-3.62-3.62c1.39-1.16 3.16-1.88 5.12-1.88 3.54 0 6.55 2.31 7.6 5.5l2.37-.78C21.08 11.03 17.15 8 12.5 8z"/></svg>
+        Reset to Default
+      </div>
+      <hr class="context-menu-separator">
+      <div class="context-menu-item" id="menu-open-app">
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        Open FocusAero
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
